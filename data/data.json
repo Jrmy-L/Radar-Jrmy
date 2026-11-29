@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:53:53Z",
+  "generated_at": "2026-11-29T07:03:49Z",
   "schema_version": "1.2",
   "technologies": [
     {
@@ -31,14 +31,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 419159481,
-          "downloads_delta_pct": -2.59,
-          "fetched_at": "2026-11-28T19:53:46.585023+00:00"
+          "downloads_weekly": 416002589,
+          "downloads_delta_pct": -0.75,
+          "fetched_at": "2026-11-29T07:03:42.680431+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -69,7 +69,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:52Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -101,15 +101,15 @@
       ],
       "metrics": {
         "pypi": {
-          "downloads_last_month": 612614521,
-          "downloads_last_week": 130106160,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-11-28T19:53:46.597167+00:00"
+          "downloads_last_month": 603301497,
+          "downloads_last_week": 129431875,
+          "downloads_delta_pct": -0.52,
+          "fetched_at": "2026-11-29T07:03:42.692813+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:52Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -140,7 +140,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:52Z",
+      "collected_at": "2026-11-29T07:03:48Z",
       "collection_status": "failed"
     },
     {
@@ -171,7 +171,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -203,14 +203,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 255226541,
-          "downloads_delta_pct": -2.67,
-          "fetched_at": "2026-11-28T19:53:46.612848+00:00"
+          "downloads_weekly": 252877364,
+          "downloads_delta_pct": -0.92,
+          "fetched_at": "2026-11-29T07:03:42.709134+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:48Z",
       "collection_status": "partial"
     },
     {
@@ -240,14 +240,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 8148824,
-          "downloads_delta_pct": -1.49,
-          "fetched_at": "2026-11-28T19:53:46.620884+00:00"
+          "downloads_weekly": 8137424,
+          "downloads_delta_pct": -0.14,
+          "fetched_at": "2026-11-29T07:03:42.717144+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -277,14 +277,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 25536953,
-          "downloads_delta_pct": -1.84,
-          "fetched_at": "2026-11-28T19:53:46.628956+00:00"
+          "downloads_weekly": 25481372,
+          "downloads_delta_pct": -0.22,
+          "fetched_at": "2026-11-29T07:03:42.725103+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -314,14 +314,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 85150172,
-          "downloads_delta_pct": -3.7,
-          "fetched_at": "2026-11-28T19:53:46.637191+00:00"
+          "downloads_weekly": 83733861,
+          "downloads_delta_pct": -1.66,
+          "fetched_at": "2026-11-29T07:03:42.733010+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -351,14 +351,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 9755025,
-          "downloads_delta_pct": -2.23,
-          "fetched_at": "2026-11-28T19:53:46.645275+00:00"
+          "downloads_weekly": 9755815,
+          "downloads_delta_pct": 0.01,
+          "fetched_at": "2026-11-29T07:03:42.741070+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -389,7 +389,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -421,14 +421,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 22630145,
-          "downloads_delta_pct": -2.03,
-          "fetched_at": "2026-11-28T19:53:46.657244+00:00"
+          "downloads_weekly": 22516808,
+          "downloads_delta_pct": -0.5,
+          "fetched_at": "2026-11-29T07:03:42.752856+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -460,14 +460,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 23710750,
-          "downloads_delta_pct": -2.66,
-          "fetched_at": "2026-11-28T19:53:46.661247+00:00"
+          "downloads_weekly": 23492238,
+          "downloads_delta_pct": -0.92,
+          "fetched_at": "2026-11-29T07:03:42.756805+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -497,15 +497,15 @@
       ],
       "metrics": {
         "pypi": {
-          "downloads_last_month": 559839943,
-          "downloads_last_week": 128478741,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-11-28T19:53:46.661261+00:00"
+          "downloads_last_month": 551857465,
+          "downloads_last_week": 127261947,
+          "downloads_delta_pct": -0.95,
+          "fetched_at": "2026-11-29T07:03:42.756821+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -536,7 +536,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -566,14 +566,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 195960346,
-          "downloads_delta_pct": -2.53,
-          "fetched_at": "2026-11-28T19:53:46.661283+00:00"
+          "downloads_weekly": 194683576,
+          "downloads_delta_pct": -0.65,
+          "fetched_at": "2026-11-29T07:03:42.756845+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -606,7 +606,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -636,14 +636,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 20970278,
-          "downloads_delta_pct": -2.61,
-          "fetched_at": "2026-11-28T19:53:46.661301+00:00"
+          "downloads_weekly": 20913184,
+          "downloads_delta_pct": -0.27,
+          "fetched_at": "2026-11-29T07:03:42.756862+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -674,7 +674,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -704,14 +704,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 7877732,
-          "downloads_delta_pct": -0.49,
-          "fetched_at": "2026-11-28T19:53:46.661317+00:00"
+          "downloads_weekly": 7868683,
+          "downloads_delta_pct": -0.11,
+          "fetched_at": "2026-11-29T07:03:42.756881+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -741,14 +741,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 649584,
-          "downloads_delta_pct": 0.46,
-          "fetched_at": "2026-11-28T19:53:46.661331+00:00"
+          "downloads_weekly": 648459,
+          "downloads_delta_pct": -0.17,
+          "fetched_at": "2026-11-29T07:03:42.756893+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -781,7 +781,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -814,7 +814,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -845,7 +845,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -876,7 +876,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -907,7 +907,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -941,7 +941,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -974,7 +974,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1005,7 +1005,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1038,7 +1038,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:46Z",
+      "collected_at": "2026-11-29T07:03:42Z",
       "collection_status": "no_source"
     },
     {
@@ -1069,7 +1069,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1102,7 +1102,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1135,7 +1135,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1168,7 +1168,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1199,7 +1199,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1230,7 +1230,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1261,7 +1261,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1294,7 +1294,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1325,7 +1325,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1355,14 +1355,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 763587,
-          "downloads_delta_pct": -1.12,
-          "fetched_at": "2026-11-28T19:53:46.661449+00:00"
+          "downloads_weekly": 759951,
+          "downloads_delta_pct": -0.48,
+          "fetched_at": "2026-11-29T07:03:42.757016+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -1393,7 +1393,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1424,7 +1424,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1455,7 +1455,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1486,7 +1486,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1516,14 +1516,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 82924183,
-          "downloads_delta_pct": -2.33,
-          "fetched_at": "2026-11-28T19:53:46.661546+00:00"
+          "downloads_weekly": 82569208,
+          "downloads_delta_pct": -0.43,
+          "fetched_at": "2026-11-29T07:03:42.757122+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -1554,7 +1554,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1584,14 +1584,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 58032897,
-          "downloads_delta_pct": -2.77,
-          "fetched_at": "2026-11-28T19:53:46.661565+00:00"
+          "downloads_weekly": 57770093,
+          "downloads_delta_pct": -0.45,
+          "fetched_at": "2026-11-29T07:03:42.757143+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -1621,20 +1621,20 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 3628368,
-          "downloads_delta_pct": -3.7,
-          "fetched_at": "2026-11-28T19:53:46.661573+00:00"
+          "downloads_weekly": 3627127,
+          "downloads_delta_pct": -0.03,
+          "fetched_at": "2026-11-29T07:03:42.757152+00:00"
         },
         "pypi": {
-          "downloads_last_month": 156451989,
-          "downloads_last_week": 36944204,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-11-28T19:53:46.661576+00:00"
+          "downloads_last_month": 155702086,
+          "downloads_last_week": 36853949,
+          "downloads_delta_pct": -0.24,
+          "fetched_at": "2026-11-29T07:03:42.757156+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -1664,15 +1664,15 @@
       ],
       "metrics": {
         "pypi": {
-          "downloads_last_month": 121518033,
-          "downloads_last_week": 26669168,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-11-28T19:53:46.661583+00:00"
+          "downloads_last_month": 119862538,
+          "downloads_last_week": 26293420,
+          "downloads_delta_pct": -1.41,
+          "fetched_at": "2026-11-29T07:03:42.757163+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -1702,14 +1702,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 6416885,
-          "downloads_delta_pct": -0.85,
-          "fetched_at": "2026-11-28T19:53:46.661593+00:00"
+          "downloads_weekly": 6418482,
+          "downloads_delta_pct": 0.02,
+          "fetched_at": "2026-11-29T07:03:42.757174+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -1739,15 +1739,15 @@
       ],
       "metrics": {
         "pypi": {
-          "downloads_last_month": 1734654,
-          "downloads_last_week": 379994,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-11-28T19:53:46.661601+00:00"
+          "downloads_last_month": 1695645,
+          "downloads_last_week": 384169,
+          "downloads_delta_pct": 1.1,
+          "fetched_at": "2026-11-29T07:03:42.757182+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -1778,7 +1778,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1809,7 +1809,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1840,7 +1840,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1871,7 +1871,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1902,7 +1902,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -1932,14 +1932,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 12020339,
-          "downloads_delta_pct": -1.44,
-          "fetched_at": "2026-11-28T19:53:46.661636+00:00"
+          "downloads_weekly": 12020872,
+          "downloads_delta_pct": 0.0,
+          "fetched_at": "2026-11-29T07:03:42.757220+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -1969,14 +1969,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 269763656,
-          "downloads_delta_pct": -2.15,
-          "fetched_at": "2026-11-28T19:53:46.661644+00:00"
+          "downloads_weekly": 268027757,
+          "downloads_delta_pct": -0.64,
+          "fetched_at": "2026-11-29T07:03:42.757228+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -2006,14 +2006,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 12219618,
-          "downloads_delta_pct": -1.11,
-          "fetched_at": "2026-11-28T19:53:46.661651+00:00"
+          "downloads_weekly": 12200326,
+          "downloads_delta_pct": -0.16,
+          "fetched_at": "2026-11-29T07:03:42.757236+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -2043,14 +2043,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 75098,
-          "downloads_delta_pct": -0.11,
-          "fetched_at": "2026-11-28T19:53:46.661667+00:00"
+          "downloads_weekly": 75295,
+          "downloads_delta_pct": 0.26,
+          "fetched_at": "2026-11-29T07:03:42.757251+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -2080,18 +2080,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 832619,
-          "downloads_delta_pct": -6.18,
-          "fetched_at": "2026-11-28T19:53:46.661681+00:00"
+          "downloads_weekly": 818200,
+          "downloads_delta_pct": -1.73,
+          "fetched_at": "2026-11-29T07:03:42.757266+00:00"
         }
       },
-      "trajectory": "declining",
-      "position_proposal": {
-        "from": "trial",
-        "to": "assess",
-        "reason": "Trajectoire en baisse ; réévaluation recommandée."
-      },
-      "collected_at": "2026-11-28T19:53:53Z",
+      "trajectory": "stable",
+      "position_proposal": null,
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -2122,7 +2118,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2153,7 +2149,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2184,7 +2180,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2215,7 +2211,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2246,7 +2242,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2277,7 +2273,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2308,7 +2304,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2338,14 +2334,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 16428267,
-          "downloads_delta_pct": -2.36,
-          "fetched_at": "2026-11-28T19:53:46.661728+00:00"
+          "downloads_weekly": 16423666,
+          "downloads_delta_pct": -0.03,
+          "fetched_at": "2026-11-29T07:03:42.757316+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -2375,14 +2371,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 4877872,
-          "downloads_delta_pct": -0.32,
-          "fetched_at": "2026-11-28T19:53:46.661739+00:00"
+          "downloads_weekly": 4881983,
+          "downloads_delta_pct": 0.08,
+          "fetched_at": "2026-11-29T07:03:42.757327+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -2413,7 +2409,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2444,7 +2440,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2475,7 +2471,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2506,7 +2502,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2537,7 +2533,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2567,15 +2563,15 @@
       ],
       "metrics": {
         "pypi": {
-          "downloads_last_month": 18616446,
-          "downloads_last_week": 4460913,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-11-28T19:53:46.661767+00:00"
+          "downloads_last_month": 18420467,
+          "downloads_last_week": 4456186,
+          "downloads_delta_pct": -0.11,
+          "fetched_at": "2026-11-29T07:03:42.757357+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -2605,18 +2601,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 5623113,
-          "downloads_delta_pct": -5.62,
-          "fetched_at": "2026-11-28T19:53:46.661777+00:00"
+          "downloads_weekly": 5519610,
+          "downloads_delta_pct": -1.84,
+          "fetched_at": "2026-11-29T07:03:42.757368+00:00"
         }
       },
-      "trajectory": "declining",
-      "position_proposal": {
-        "from": "trial",
-        "to": "assess",
-        "reason": "Trajectoire en baisse ; réévaluation recommandée."
-      },
-      "collected_at": "2026-11-28T19:53:53Z",
+      "trajectory": "stable",
+      "position_proposal": null,
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -2647,7 +2639,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2678,7 +2670,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2709,7 +2701,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2740,7 +2732,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2771,7 +2763,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2801,14 +2793,14 @@
       ],
       "metrics": {
         "npm": {
-          "downloads_weekly": 54735439,
-          "downloads_delta_pct": -2.85,
-          "fetched_at": "2026-11-28T19:53:46.661816+00:00"
+          "downloads_weekly": 54196627,
+          "downloads_delta_pct": -0.98,
+          "fetched_at": "2026-11-29T07:03:42.757407+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -2839,7 +2831,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2870,7 +2862,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2901,7 +2893,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2932,7 +2924,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2963,7 +2955,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -2994,7 +2986,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -3025,7 +3017,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -3056,7 +3048,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -3087,7 +3079,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -3118,7 +3110,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -3149,7 +3141,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -3180,7 +3172,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "failed"
     },
     {
@@ -3210,15 +3202,15 @@
       ],
       "metrics": {
         "pypi": {
-          "downloads_last_month": 56321670,
-          "downloads_last_week": 12150702,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-11-28T19:53:46.661876+00:00"
+          "downloads_last_month": 55604765,
+          "downloads_last_week": 12202126,
+          "downloads_delta_pct": 0.42,
+          "fetched_at": "2026-11-29T07:03:42.757469+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -3248,15 +3240,15 @@
       ],
       "metrics": {
         "pypi": {
-          "downloads_last_month": 10896577,
-          "downloads_last_week": 2387843,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-11-28T19:53:46.661887+00:00"
+          "downloads_last_month": 10529339,
+          "downloads_last_week": 2360298,
+          "downloads_delta_pct": -1.15,
+          "fetched_at": "2026-11-29T07:03:42.757479+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -3286,15 +3278,15 @@
       ],
       "metrics": {
         "pypi": {
-          "downloads_last_month": 13398415,
-          "downloads_last_week": 2971403,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-11-28T19:53:46.661894+00:00"
+          "downloads_last_month": 13161969,
+          "downloads_last_week": 2805075,
+          "downloads_delta_pct": -5.6,
+          "fetched_at": "2026-11-29T07:03:42.757486+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -3324,15 +3316,15 @@
       ],
       "metrics": {
         "pypi": {
-          "downloads_last_month": 2858028,
-          "downloads_last_week": 729092,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-11-28T19:53:46.661902+00:00"
+          "downloads_last_month": 2863904,
+          "downloads_last_week": 745548,
+          "downloads_delta_pct": 2.26,
+          "fetched_at": "2026-11-29T07:03:42.757494+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     },
     {
@@ -3362,15 +3354,15 @@
       ],
       "metrics": {
         "pypi": {
-          "downloads_last_month": 61303430,
-          "downloads_last_week": 13729362,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-11-28T19:53:46.661908+00:00"
+          "downloads_last_month": 60109952,
+          "downloads_last_week": 13583072,
+          "downloads_delta_pct": -1.07,
+          "fetched_at": "2026-11-29T07:03:42.757501+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-11-28T19:53:53Z",
+      "collected_at": "2026-11-29T07:03:49Z",
       "collection_status": "partial"
     }
   ]
