@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:47:01Z",
+  "generated_at": "2026-12-23T13:32:54Z",
   "schema_version": "1.2",
   "technologies": [
     {
@@ -29,17 +29,11 @@
         "APIs GraphQL, NestJS, Next.js",
         "Librairies partagées nécessitant un contrat fort"
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 487400048,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.037865+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:53Z",
+      "collection_status": "failed"
     },
     {
       "id": "java",
@@ -69,7 +63,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:53Z",
       "collection_status": "failed"
     },
     {
@@ -103,13 +97,13 @@
         "pypi": {
           "downloads_last_month": 623219175,
           "downloads_last_week": 151333485,
-          "downloads_delta_pct": -1.84,
-          "fetched_at": "2026-12-23T05:46:54.048840+00:00"
+          "downloads_delta_pct": 0.0,
+          "fetched_at": "2026-12-23T13:32:47.369431+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:53Z",
       "collection_status": "partial"
     },
     {
@@ -140,7 +134,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:53Z",
       "collection_status": "failed"
     },
     {
@@ -171,7 +165,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:53Z",
       "collection_status": "failed"
     },
     {
@@ -201,17 +195,11 @@
         "Sites e-commerce / marketing avec Next.js (SSR/SSG)",
         "Dashboards et outils internes"
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 294549902,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.062964+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:53Z",
+      "collection_status": "failed"
     },
     {
       "id": "angular",
@@ -238,17 +226,11 @@
         "Portails internes nécessitant une architecture stricte",
         "Migration depuis AngularJS en contexte existant"
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 9145991,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.070127+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:53Z",
+      "collection_status": "failed"
     },
     {
       "id": "vuejs",
@@ -275,17 +257,11 @@
         "Applications PHP/Laravel avec composants interactifs",
         "Projets cherchant une alternative React plus progressive"
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 29520690,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.077138+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:53Z",
+      "collection_status": "failed"
     },
     {
       "id": "nextjs",
@@ -312,17 +288,11 @@
         "Applications full-stack React sans backend séparé",
         "Portails marketing haute performance"
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 95189795,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.084468+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:53Z",
+      "collection_status": "failed"
     },
     {
       "id": "svelte",
@@ -349,17 +319,11 @@
         "Applications légères où la taille du bundle est critique",
         "Projets expérimentaux ou applications internes à haute interactivité"
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 11636639,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.091563+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:53Z",
+      "collection_status": "failed"
     },
     {
       "id": "spring-boot",
@@ -389,7 +353,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:53Z",
       "collection_status": "failed"
     },
     {
@@ -419,17 +383,11 @@
         "Backends modulaires avec validation de contrats",
         "Services Node.js nécessitant peu d'abstraction"
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 25522198,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.102137+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:53Z",
+      "collection_status": "failed"
     },
     {
       "id": "nestjs",
@@ -458,17 +416,11 @@
         "BFF (Backend For Frontend) dans un monorepo",
         "Microservices Node.js nécessitant une architecture rigoureuse"
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 26322052,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.105641+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:53Z",
+      "collection_status": "failed"
     },
     {
       "id": "fastapi",
@@ -499,13 +451,13 @@
         "pypi": {
           "downloads_last_month": 585905263,
           "downloads_last_week": 140802704,
-          "downloads_delta_pct": 0.85,
-          "fetched_at": "2026-12-23T05:46:54.105657+00:00"
+          "downloads_delta_pct": 0.0,
+          "fetched_at": "2026-12-23T13:32:47.427918+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:53Z",
       "collection_status": "partial"
     },
     {
@@ -536,7 +488,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:53Z",
       "collection_status": "failed"
     },
     {
@@ -564,17 +516,11 @@
         "Prototypes Node.js rapides",
         "Middleware servers et reverse proxies custom"
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 222194317,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.105676+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:53Z",
+      "collection_status": "failed"
     },
     {
       "id": "flutter",
@@ -606,7 +552,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:53Z",
       "collection_status": "failed"
     },
     {
@@ -634,17 +580,11 @@
         "Applications grand public avec composants natifs standard",
         "Projets avec budget limité nécessitant iOS + Android"
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 22850484,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.105690+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:53Z",
+      "collection_status": "failed"
     },
     {
       "id": "kotlin-multiplatform",
@@ -674,7 +614,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:53Z",
       "collection_status": "failed"
     },
     {
@@ -702,17 +642,11 @@
         "Applications B2B internes à distribution rapide",
         "Prototypes mobiles depuis une base web existante"
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 9015037,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.105704+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:53Z",
+      "collection_status": "failed"
     },
     {
       "id": "ionic",
@@ -739,17 +673,11 @@
         "Applications B2B internes avec équipes Angular",
         "Éviter pour les nouveaux projets — préférer Flutter ou React Native"
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 702114,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.105713+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:54Z",
+      "collection_status": "failed"
     },
     {
       "id": "postgresql",
@@ -781,7 +709,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -814,7 +742,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:53Z",
       "collection_status": "failed"
     },
     {
@@ -845,7 +773,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -876,7 +804,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -907,7 +835,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -941,7 +869,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -974,7 +902,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1005,7 +933,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1038,7 +966,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:46:54Z",
+      "collected_at": "2026-12-23T13:32:47Z",
       "collection_status": "no_source"
     },
     {
@@ -1069,7 +997,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1102,7 +1030,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1135,7 +1063,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1168,7 +1096,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1199,7 +1127,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1230,7 +1158,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1261,7 +1189,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1294,7 +1222,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1325,7 +1253,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1353,17 +1281,11 @@
         "Audit des images Docker avec fix guidés",
         "Monitoring continu des CVEs en production"
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 844150,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.105810+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:54Z",
+      "collection_status": "failed"
     },
     {
       "id": "owasp-zap",
@@ -1393,7 +1315,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1424,7 +1346,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1455,7 +1377,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1486,7 +1408,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1514,17 +1436,11 @@
         "APIs haute performance avec streaming",
         "BFF mobile (protocole compact sur réseau mobile)"
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 93508466,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.105897+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:54Z",
+      "collection_status": "failed"
     },
     {
       "id": "pulsar",
@@ -1554,7 +1470,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1582,17 +1498,11 @@
         "Extraction d'informations structurées depuis du texte",
         "Code review et génération de code assistée"
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 66119347,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.105911+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:54Z",
+      "collection_status": "failed"
     },
     {
       "id": "langchain",
@@ -1620,21 +1530,16 @@
         "Pipelines de traitement LLM complexes"
       ],
       "metrics": {
-        "npm": {
-          "downloads_weekly": 4235241,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.105918+00:00"
-        },
         "pypi": {
           "downloads_last_month": 174119503,
           "downloads_last_week": 43147459,
-          "downloads_delta_pct": -0.47,
-          "fetched_at": "2026-12-23T05:46:54.105921+00:00"
+          "downloads_delta_pct": 0.0,
+          "fetched_at": "2026-12-23T13:32:47.428157+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "partial"
     },
     {
@@ -1666,13 +1571,13 @@
         "pypi": {
           "downloads_last_month": 118759372,
           "downloads_last_week": 27965052,
-          "downloads_delta_pct": 0.31,
-          "fetched_at": "2026-12-23T05:46:54.105927+00:00"
+          "downloads_delta_pct": 0.0,
+          "fetched_at": "2026-12-23T13:32:47.428163+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "partial"
     },
     {
@@ -1700,17 +1605,11 @@
         "LLM on-premise avec Mixtral 8x7B",
         "Applications nécessitant une conformité RGPD stricte"
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 4829706,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.105936+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:54Z",
+      "collection_status": "failed"
     },
     {
       "id": "llamaindex",
@@ -1741,13 +1640,13 @@
         "pypi": {
           "downloads_last_month": 1641061,
           "downloads_last_week": 366599,
-          "downloads_delta_pct": -2.45,
-          "fetched_at": "2026-12-23T05:46:54.105943+00:00"
+          "downloads_delta_pct": 0.0,
+          "fetched_at": "2026-12-23T13:32:47.428178+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "partial"
     },
     {
@@ -1778,7 +1677,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1809,7 +1708,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1840,7 +1739,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1871,7 +1770,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1902,7 +1801,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -1930,17 +1829,11 @@
         "Évaluer Astro sur un parcours réel avec budget de performance mesuré.",
         "Construire un design system ou une interface modulaire maintenue en équipe."
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 14131767,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.105968+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:54Z",
+      "collection_status": "failed"
     },
     {
       "id": "vite",
@@ -1967,17 +1860,11 @@
         "Évaluer Vite sur un parcours réel avec budget de performance mesuré.",
         "Construire un design system ou une interface modulaire maintenue en équipe."
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 319344787,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.105975+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:54Z",
+      "collection_status": "failed"
     },
     {
       "id": "solidjs",
@@ -2004,17 +1891,11 @@
         "Évaluer SolidJS sur un parcours réel avec budget de performance mesuré.",
         "Construire un design system ou une interface modulaire maintenue en équipe."
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 14026413,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.105981+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:54Z",
+      "collection_status": "failed"
     },
     {
       "id": "qwik",
@@ -2041,17 +1922,11 @@
         "Évaluer Qwik sur un parcours réel avec budget de performance mesuré.",
         "Construire un design system ou une interface modulaire maintenue en équipe."
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 56118,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.105991+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:54Z",
+      "collection_status": "failed"
     },
     {
       "id": "remix",
@@ -2078,17 +1953,11 @@
         "Évaluer Remix sur un parcours réel avec budget de performance mesuré.",
         "Construire un design system ou une interface modulaire maintenue en équipe."
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 916783,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.106000+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:54Z",
+      "collection_status": "failed"
     },
     {
       "id": "django",
@@ -2118,7 +1987,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2149,7 +2018,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2180,7 +2049,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2211,7 +2080,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2242,7 +2111,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2273,7 +2142,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2304,7 +2173,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2332,17 +2201,11 @@
         "Application terrain nécessitant mode hors ligne, notifications ou accès matériel.",
         "Prototype multiplateforme comparant qualité native, coût et vitesse de livraison."
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 18687122,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.106035+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:54Z",
+      "collection_status": "failed"
     },
     {
       "id": "tauri",
@@ -2369,17 +2232,11 @@
         "Application terrain nécessitant mode hors ligne, notifications ou accès matériel.",
         "Prototype multiplateforme comparant qualité native, coût et vitesse de livraison."
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 5325846,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.106044+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:00Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:54Z",
+      "collection_status": "failed"
     },
     {
       "id": "mysql",
@@ -2409,7 +2266,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2440,7 +2297,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2471,7 +2328,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2502,7 +2359,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2533,7 +2390,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2565,13 +2422,13 @@
         "pypi": {
           "downloads_last_month": 21380745,
           "downloads_last_week": 5069769,
-          "downloads_delta_pct": 0.03,
-          "fetched_at": "2026-12-23T05:46:54.106069+00:00"
+          "downloads_delta_pct": 0.0,
+          "fetched_at": "2026-12-23T13:32:47.428302+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "partial"
     },
     {
@@ -2599,17 +2456,11 @@
         "Standardiser la livraison d’un service depuis le poste local jusqu’à la production.",
         "Industrialiser une plateforme avec contrôles, rollback et responsabilités documentées."
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 7217197,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.106075+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:54Z",
+      "collection_status": "failed"
     },
     {
       "id": "helm",
@@ -2639,7 +2490,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2670,7 +2521,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2701,7 +2552,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2732,7 +2583,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2763,7 +2614,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2791,17 +2642,11 @@
         "Construire des SLI/SLO et des alertes reliées à des actions opérationnelles.",
         "Instrumenter un parcours critique et vérifier la capacité de diagnostic de bout en bout."
       ],
-      "metrics": {
-        "npm": {
-          "downloads_weekly": 60189397,
-          "downloads_delta_pct": 0.0,
-          "fetched_at": "2026-12-23T05:46:54.106104+00:00"
-        }
-      },
+      "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
-      "collection_status": "partial"
+      "collected_at": "2026-12-23T13:32:54Z",
+      "collection_status": "failed"
     },
     {
       "id": "signoz",
@@ -2831,7 +2676,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2862,7 +2707,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2893,7 +2738,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2924,7 +2769,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2955,7 +2800,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -2986,7 +2831,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -3017,7 +2862,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -3048,7 +2893,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -3079,7 +2924,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -3110,7 +2955,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -3141,7 +2986,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -3172,7 +3017,7 @@
       "metrics": {},
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "failed"
     },
     {
@@ -3204,13 +3049,13 @@
         "pypi": {
           "downloads_last_month": 56037367,
           "downloads_last_week": 13645635,
-          "downloads_delta_pct": 0.97,
-          "fetched_at": "2026-12-23T05:46:54.106150+00:00"
+          "downloads_delta_pct": 0.0,
+          "fetched_at": "2026-12-23T13:32:47.428381+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "partial"
     },
     {
@@ -3242,13 +3087,13 @@
         "pypi": {
           "downloads_last_month": 9570607,
           "downloads_last_week": 2287591,
-          "downloads_delta_pct": 0.47,
-          "fetched_at": "2026-12-23T05:46:54.106158+00:00"
+          "downloads_delta_pct": 0.0,
+          "fetched_at": "2026-12-23T13:32:47.428388+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "partial"
     },
     {
@@ -3280,13 +3125,13 @@
         "pypi": {
           "downloads_last_month": 14428761,
           "downloads_last_week": 4152190,
-          "downloads_delta_pct": -2.4,
-          "fetched_at": "2026-12-23T05:46:54.106164+00:00"
+          "downloads_delta_pct": 0.0,
+          "fetched_at": "2026-12-23T13:32:47.428394+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "partial"
     },
     {
@@ -3318,13 +3163,13 @@
         "pypi": {
           "downloads_last_month": 3002568,
           "downloads_last_week": 643752,
-          "downloads_delta_pct": -1.04,
-          "fetched_at": "2026-12-23T05:46:54.106170+00:00"
+          "downloads_delta_pct": 0.0,
+          "fetched_at": "2026-12-23T13:32:47.428400+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "partial"
     },
     {
@@ -3356,13 +3201,13 @@
         "pypi": {
           "downloads_last_month": 64084143,
           "downloads_last_week": 15077330,
-          "downloads_delta_pct": 0.42,
-          "fetched_at": "2026-12-23T05:46:54.106175+00:00"
+          "downloads_delta_pct": 0.0,
+          "fetched_at": "2026-12-23T13:32:47.428405+00:00"
         }
       },
       "trajectory": "stable",
       "position_proposal": null,
-      "collected_at": "2026-12-23T05:47:01Z",
+      "collected_at": "2026-12-23T13:32:54Z",
       "collection_status": "partial"
     }
   ]
